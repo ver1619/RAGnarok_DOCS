@@ -2,14 +2,19 @@
 
 <div align="center">
 
-![RAGnarok](https://img.shields.io/badge/RAGnarok-v1.0-blueviolet?style=for-the-badge&logo=shield)
-![documentation](https://img.shields.io/badge/documentation-Complete-brightgreen?style=for-the-badge&logo=gitbook)
+![RAGnarok](https://img.shields.io/badge/RAGnarok-v0.1-blueviolet?style=for-the-badge&logo=shield)
+![documentation](https://img.shields.io/badge/documentation-DEPRECIATED-red?style=for-the-badge&logo=gitbook)
 
 <br/>
 
 **A high-performance, modular, local Python-based Retrieval-Augmented Generation (RAG) system with parent-child chunking, multi-strategy retrieval, native guardrails, and continuous CI/CD evaluation loops.**
 
 </div>
+
+---
+
+> [!NOTE]
+> Go through the updated documentation: [RAGnarokv1.0.0](https://github.com/uehera/RAGnarok/blob/main/README.md#-documentation-portal).
 
 ---
 
